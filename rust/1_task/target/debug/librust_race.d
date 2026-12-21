@@ -1,0 +1,1 @@
+/home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/debug/librust_race.rlib: /home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/src/lib.rs /home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/src/thread_race.rs

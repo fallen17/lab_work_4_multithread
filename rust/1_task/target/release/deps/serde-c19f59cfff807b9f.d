@@ -1,0 +1,14 @@
+/home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/deps/serde-c19f59cfff807b9f.d: /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/build/serde-7238bacd3cee501c/out/private.rs
+
+/home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/deps/libserde-c19f59cfff807b9f.rlib: /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/build/serde-7238bacd3cee501c/out/private.rs
+
+/home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/deps/libserde-c19f59cfff807b9f.rmeta: /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs /home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs /home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/build/serde-7238bacd3cee501c/out/private.rs
+
+/home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/lib.rs:
+/home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/integer128.rs:
+/home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/mod.rs:
+/home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/de.rs:
+/home/idimeshev/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.230/src/private/ser.rs:
+/home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/build/serde-7238bacd3cee501c/out/private.rs:
+
+# env-dep:OUT_DIR=/home/idimeshev/peace/2_курс/лабы/lab_work_4/rust/1_task/target/release/build/serde-7238bacd3cee501c/out
